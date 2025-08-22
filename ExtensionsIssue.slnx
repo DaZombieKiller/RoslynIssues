@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExtensionConsumer/ExtensionConsumer.csproj" />
+  <Project Path="ExtensionLib/ExtensionLib.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ExtensionLib\ExtensionLib.csproj" ReferenceOutputAssembly="false" />
+    <Reference Include="..\artifacts\bin\ExtensionLib\$(Configuration)\ExtensionLib.dll" />
+  </ItemGroup>
+</Project>
